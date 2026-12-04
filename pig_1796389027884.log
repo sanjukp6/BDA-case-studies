@@ -1,0 +1,16 @@
+Error before Pig is launched
+----------------------------
+ERROR 2998: Unhandled internal error. 'void com.google.common.io.Closeables.closeQuietly(java.io.Closeable)'
+
+java.lang.NoSuchMethodError: 'void com.google.common.io.Closeables.closeQuietly(java.io.Closeable)'
+	at org.apache.pig.Main.log4jConfAsProperties(Main.java:826)
+	at org.apache.pig.Main.configureLog4J(Main.java:769)
+	at org.apache.pig.Main.run(Main.java:409)
+	at org.apache.pig.Main.main(Main.java:175)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.apache.hadoop.util.RunJar.run(RunJar.java:333)
+	at org.apache.hadoop.util.RunJar.main(RunJar.java:254)
+================================================================================

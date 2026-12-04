@@ -1,0 +1,8 @@
+192.168.10.45 [04/Dec/2026:10:15:01 +0530] "GET /api/v1/accounts/summary HTTP/1.1" 200 "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+10.24.8.19 [04/Dec/2026:10:15:04 +0530] "POST /api/v1/transfers/initiate HTTP/1.1" 200 "Mozilla/5.0 (Linux; Android 14)"
+172.16.4.88 [04/Dec/2026:10:15:07 +0530] "GET /api/v1/cards/statement HTTP/1.1" 200 "InternalBankBot/2.4 (monitoring-healthcheck)"
+203.0.113.77 [04/Dec/2026:10:15:11 +0530] "GET /api/v1/loans/eligibility HTTP/1.1" 401 "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+198.51.100.23 [04/Dec/2026:10:15:15 +0530] "POST /api/v1/payments/billpay HTTP/1.1" 201 "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0)"
+MALFORMED_LINE_WITHOUT_TIMESTAMP_OR_STATUS
+10.99.1.5 [04/Dec/2026:10:15:22 +0530] "GET /api/v1/profile/kyc HTTP/1.1" 200 "InternalBankBot/1.0 (audit-crawler)"
+192.168.10.102 [04/Dec/2026:10:15:28 +0530] "PUT /api/v1/alerts/preferences HTTP/1.1" 200 "Mozilla/5.0 (X11; Ubuntu; Linux x86_64)"
