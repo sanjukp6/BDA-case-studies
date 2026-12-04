@@ -1,0 +1,4 @@
+Department: CSE
+Subject: Big Data Analytics
+Student: Aarav Sharma (USN: 4BD23CS001)
+Submission: HDFS Architecture and Block Replication Report

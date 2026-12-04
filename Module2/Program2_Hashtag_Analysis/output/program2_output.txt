@@ -1,0 +1,11 @@
+#bigdata	6
+#ai	3
+#hadoop	3
+#python	3
+#cloudcomputing	2
+#dataengineering	2
+#hackathon	2
+#machinelearning	1
+#mapreduce	1
+#mongodb	1
+#yarn	1

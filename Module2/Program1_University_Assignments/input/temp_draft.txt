@@ -1,0 +1,1 @@
+Temporary draft file to demonstrate HDFS file deletion.

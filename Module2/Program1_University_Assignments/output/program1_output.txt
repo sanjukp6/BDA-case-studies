@@ -1,0 +1,42 @@
+=== 1. Cleaning up previous /university directory (if any) ===
+
+=== 2. Creating Department Directories in HDFS ===
+Found 4 items
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/Archive
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/CSE
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/ECE
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/ISE
+
+=== 3. Uploading Assignment Files to HDFS ===
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/Archive
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/CSE
+-rw-r--r--   1 usersanju supergroup        143 2026-12-04 12:13 /university/departments/CSE/cse_assignment1.txt
+-rw-r--r--   1 usersanju supergroup         56 2026-12-04 12:13 /university/departments/CSE/temp_draft.txt
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/ECE
+-rw-r--r--   1 usersanju supergroup        136 2026-12-04 12:13 /university/departments/ECE/ece_assignment1.txt
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/ISE
+-rw-r--r--   1 usersanju supergroup        145 2026-12-04 12:13 /university/departments/ISE/ise_assignment1.txt
+
+=== 4. Displaying Assignment File Content (CSE) ===
+Department: CSE
+Subject: Big Data Analytics
+Student: Aarav Sharma (USN: 4BD23CS001)
+Submission: HDFS Architecture and Block Replication Report
+
+=== 5. Moving ECE Assignment to Archive Directory ===
+Found 1 items
+-rw-r--r--   1 usersanju supergroup        136 2026-12-04 12:13 /university/departments/Archive/ece_assignment1.txt
+
+=== 6. Deleting Temporary Draft File from CSE ===
+Deleted /university/departments/CSE/temp_draft.txt
+
+=== 7. Final HDFS Directory Structure ===
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/Archive
+-rw-r--r--   1 usersanju supergroup        136 2026-12-04 12:13 /university/departments/Archive/ece_assignment1.txt
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/CSE
+-rw-r--r--   1 usersanju supergroup        143 2026-12-04 12:13 /university/departments/CSE/cse_assignment1.txt
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/ECE
+drwxr-xr-x   - usersanju supergroup          0 2026-12-04 12:13 /university/departments/ISE
+-rw-r--r--   1 usersanju supergroup        145 2026-12-04 12:13 /university/departments/ISE/ise_assignment1.txt

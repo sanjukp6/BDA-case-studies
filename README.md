@@ -4,7 +4,7 @@ This repository contains module-wise case studies, code, input datasets, generat
 
 ## Modules
 * [Module 1: Online Shopping Data & Student Database Migration](./Module1/README.md) — Completed
-* Module 2 — Upcoming
+* [Module 2: Hadoop HDFS, Hashtag MapReduce & Telecom CDR Analytics](./Module2/README.md) — Completed
 * Module 3 — Upcoming
 * Module 4 — Upcoming
 * Module 5 — Upcoming

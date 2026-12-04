@@ -1,0 +1,8 @@
+Exploring Hadoop HDFS today! #BigData #Hadoop #CloudComputing
+MapReduce makes distributed processing powerful #BigData #MapReduce #Hadoop
+Building real-time pipelines with Spark and Kafka #BigData #DataEngineering #AI
+Preparing for our college hackathon! #Hackathon #AI #Python #BigData
+Learning NoSQL migration from MySQL to MongoDB #MongoDB #BigData #DataEngineering
+YARN resource management keeps clusters balanced #Hadoop #YARN #BigData
+Deploying machine learning models at scale #AI #MachineLearning #Python
+Weekend coding sprint with the team #Hackathon #Python #CloudComputing
