@@ -1,0 +1,18 @@
+=== PROGRAM 1: ONLINE SHOPPING WEBSITE DATA ===
+
+1. Dataset Classification & Storage Footprint:
+ - customers.csv      | Structured Data (Tabular CSV)          | Size: 201 bytes
+ - transactions.json  | Semi-Structured Data (Key-Value JSON)  | Size: 322 bytes
+ - reviews.txt        | Unstructured Data (Free-form Text)     | Size: 202 bytes
+
+2. Analyzing Structured Data (customers.csv):
+ Total Customers: 4
+ Customers by City: {'Bengaluru': 2, 'Mysuru': 1, 'Davangere': 1}
+
+3. Analyzing Semi-Structured Data (transactions.json):
+ Total Transactions: 2 | Total Revenue: Rs. 4098.50
+
+4. Inspecting Unstructured Data (reviews.txt):
+ Total Reviews: 2 | Total Words: 34 (Requires NLP for sentiment/insights)
+
+Conclusion: Structured data (CSV) is easiest to analyze because its fixed schema enables direct filtering, grouping, and aggregation without complex parsing or NLP.

@@ -1,0 +1,16 @@
+[
+  {
+    "transaction_id": "TXN9001",
+    "customer_id": 101,
+    "amount": 2499.00,
+    "items": ["Wireless Mouse", "USB-C Hub"],
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "TXN9002",
+    "customer_id": 102,
+    "amount": 1599.50,
+    "items": ["Laptop Stand"],
+    "payment_method": "Credit Card"
+  }
+]

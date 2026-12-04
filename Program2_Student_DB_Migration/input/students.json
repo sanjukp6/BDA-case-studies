@@ -1,0 +1,6 @@
+[
+  {"student_id": 101, "name": "Aarav Sharma", "department": "CSE", "semester": 5, "cgpa": 8.75, "email": "aarav@college.edu", "skills": ["Python", "SQL"]},
+  {"student_id": 102, "name": "Priya Nair", "department": "ISE", "semester": 5, "cgpa": 9.10, "email": "priya@college.edu", "skills": ["Java", "Cloud"]},
+  {"student_id": 103, "name": "Rohan Verma", "department": "ECE", "semester": 3, "cgpa": 7.85, "email": "rohan@college.edu"},
+  {"student_id": 104, "name": "Sneha Reddy", "department": "CSE", "semester": 7, "cgpa": 8.95, "email": "sneha@college.edu", "skills": ["FastAPI", "Machine Learning"]}
+]

@@ -1,0 +1,74 @@
+=== Insert Result ===
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b12a82ba5c5527e9cc7a23a'),
+    '1': ObjectId('6b12a82ba5c5527e9cc7a23b'),
+    '2': ObjectId('6b12a82ba5c5527e9cc7a23c'),
+    '3': ObjectId('6b12a82ba5c5527e9cc7a23d')
+  }
+}
+
+=== All Students ===
+[
+  {
+    _id: ObjectId('6b12a82ba5c5527e9cc7a23a'),
+    student_id: 101,
+    name: 'Aarav Sharma',
+    department: 'CSE',
+    semester: 5,
+    cgpa: 8.75,
+    email: 'aarav@college.edu',
+    skills: [
+      'Python',
+      'SQL'
+    ]
+  },
+  {
+    _id: ObjectId('6b12a82ba5c5527e9cc7a23b'),
+    student_id: 102,
+    name: 'Priya Nair',
+    department: 'ISE',
+    semester: 5,
+    cgpa: 9.1,
+    email: 'priya@college.edu',
+    skills: [
+      'Java',
+      'Cloud'
+    ]
+  },
+  {
+    _id: ObjectId('6b12a82ba5c5527e9cc7a23c'),
+    student_id: 103,
+    name: 'Rohan Verma',
+    department: 'ECE',
+    semester: 3,
+    cgpa: 7.85,
+    email: 'rohan@college.edu'
+  },
+  {
+    _id: ObjectId('6b12a82ba5c5527e9cc7a23d'),
+    student_id: 104,
+    name: 'Sneha Reddy',
+    department: 'CSE',
+    semester: 7,
+    cgpa: 8.95,
+    email: 'sneha@college.edu',
+    skills: [
+      'FastAPI',
+      'Machine Learning'
+    ]
+  }
+]
+
+=== CSE Students with CGPA > 8.5 ===
+[
+  {
+    name: 'Aarav Sharma',
+    cgpa: 8.75
+  },
+  {
+    name: 'Sneha Reddy',
+    cgpa: 8.95
+  }
+]
