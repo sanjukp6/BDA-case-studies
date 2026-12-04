@@ -1,0 +1,6 @@
+[
+  { "book_id": "BK101", "title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "category": "Distributed Systems", "copies": 4, "available": true },
+  { "book_id": "BK102", "title": "Clean Code", "author": "Robert C. Martin", "category": "Software Engineering", "copies": 6, "available": true },
+  { "book_id": "BK103", "title": "Database Internals", "author": "Alex Petrov", "category": "Databases", "copies": 3, "available": true },
+  { "book_id": "BK104", "title": "Introduction to Algorithms", "author": "Thomas H. Cormen", "category": "Algorithms", "copies": 5, "available": false }
+]

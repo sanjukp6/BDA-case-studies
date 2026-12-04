@@ -1,0 +1,54 @@
+[
+  {
+    "portfolio_id": "PF-1001",
+    "client_name": "Apex Institutional Fund",
+    "currency": "USD",
+    "cash_balance": 250000.00,
+    "compliance_tier": "TIER_1_VERIFIED",
+    "holdings": [
+      {
+        "asset_type": "EQUITY",
+        "symbol": "AAPL",
+        "units": 500,
+        "avg_cost": 185.00,
+        "metadata": {
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "isin": "US0378331005"
+        }
+      },
+      {
+        "asset_type": "BOND",
+        "symbol": "UST-10Y",
+        "units": 100,
+        "avg_cost": 990.00,
+        "metadata": {
+          "maturity_date": "2034-11-15",
+          "coupon_rate_pct": 4.25,
+          "issuer": "US Treasury"
+        }
+      }
+    ]
+  },
+  {
+    "portfolio_id": "PF-1002",
+    "client_name": "Meridian Global Wealth",
+    "currency": "USD",
+    "cash_balance": 180000.00,
+    "compliance_tier": "TIER_1_VERIFIED",
+    "holdings": [
+      {
+        "asset_type": "OPTION",
+        "symbol": "NVDA-C140",
+        "units": 20,
+        "avg_cost": 1200.00,
+        "metadata": {
+          "option_style": "CALL",
+          "strike_price": 140.00,
+          "contract_multiplier": 100,
+          "expiry_date": "2027-03-19"
+        }
+      }
+    ]
+  }
+]

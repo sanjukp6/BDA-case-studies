@@ -1,0 +1,88 @@
+=== 1. Seeding Polymorphic Portfolios Collection ===
+Inserted 2 portfolios.
+
+=== 2. Executing Atomic Multi-Document Settlement (PF-1001 -> PF-1002: 100 AAPL @ $190.00 = $19,000) ===
+Transaction COMMITTED successfully: TXN-1796387563444
+
+=== 3. Updated Portfolios State ===
+[
+  {
+    "portfolio_id": "PF-1001",
+    "client_name": "Apex Institutional Fund",
+    "currency": "USD",
+    "cash_balance": 269000.0,
+    "compliance_tier": "TIER_1_VERIFIED",
+    "holdings": [
+      {
+        "asset_type": "EQUITY",
+        "symbol": "AAPL",
+        "units": 400,
+        "avg_cost": 185.0,
+        "metadata": {
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "isin": "US0378331005"
+        }
+      },
+      {
+        "asset_type": "BOND",
+        "symbol": "UST-10Y",
+        "units": 100,
+        "avg_cost": 990.0,
+        "metadata": {
+          "maturity_date": "2034-11-15",
+          "coupon_rate_pct": 4.25,
+          "issuer": "US Treasury"
+        }
+      }
+    ]
+  },
+  {
+    "portfolio_id": "PF-1002",
+    "client_name": "Meridian Global Wealth",
+    "currency": "USD",
+    "cash_balance": 161000.0,
+    "compliance_tier": "TIER_1_VERIFIED",
+    "holdings": [
+      {
+        "asset_type": "OPTION",
+        "symbol": "NVDA-C140",
+        "units": 20,
+        "avg_cost": 1200.0,
+        "metadata": {
+          "option_style": "CALL",
+          "strike_price": 140.0,
+          "contract_multiplier": 100,
+          "expiry_date": "2027-03-19"
+        }
+      },
+      {
+        "asset_type": "EQUITY",
+        "symbol": "AAPL",
+        "units": 100,
+        "avg_cost": 190.0,
+        "metadata": {
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "isin": "US0378331005"
+        }
+      }
+    ]
+  }
+]
+
+=== 4. Append-Only Audit Trail (ledger_logs) ===
+[
+  {
+    "tx_id": "TXN-1796387563444",
+    "tx_hash_sha256": "ef03271e5242728cec0b7f4af3dbbc82b698783d8f3b6b8cb635b7aadd389dae",
+    "from_portfolio": "PF-1001",
+    "to_portfolio": "PF-1002",
+    "symbol": "AAPL",
+    "units_transferred": 100,
+    "settlement_amount_usd": 19000.0,
+    "compliance_tag": "FINRA_SEC_T1_CLEARED",
+    "status": "COMMITTED",
+    "recorded_at": "2026-12-04T12:32:43.444134+00:00"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "sku": "ELEC-1001",
+    "title": "4K Smart OLED TV 55-inch",
+    "brand": "Sony",
+    "department": "Electronics",
+    "base_price": 74990.00,
+    "inventory_count": 14,
+    "attributes": {
+      "voltage": "220V-240V AC",
+      "warranty_period_months": 24,
+      "refresh_rate_hz": 120,
+      "hdr_support": ["Dolby Vision", "HDR10"]
+    }
+  },
+  {
+    "sku": "ELEC-1002",
+    "title": "Noise-Cancelling Wireless Headphones",
+    "brand": "Bose",
+    "department": "Electronics",
+    "base_price": 24900.00,
+    "inventory_count": 30,
+    "attributes": {
+      "voltage": "5V USB-C",
+      "warranty_period_months": 12,
+      "battery_hours": 24
+    }
+  },
+  {
+    "sku": "APPR-2001",
+    "title": "Heavyweight Cotton Hoodie",
+    "brand": "Nike",
+    "department": "Apparel",
+    "base_price": 3495.00,
+    "inventory_count": 45,
+    "attributes": {
+      "sizes_available": ["S", "M", "L", "XL"],
+      "material": "80% Cotton / 20% Polyester",
+      "fit": "Relaxed"
+    }
+  },
+  {
+    "sku": "APPR-2002",
+    "title": "Merino Wool Crewneck Sweater",
+    "brand": "Uniqlo",
+    "department": "Apparel",
+    "base_price": 2990.00,
+    "inventory_count": 25,
+    "attributes": {
+      "sizes_available": ["M", "L"],
+      "material": "100% Merino Wool",
+      "care_instruction": "Hand wash cold"
+    }
+  },
+  {
+    "sku": "GROC-3001",
+    "title": "Organic Hass Avocados (Pack of 4)",
+    "brand": "NatureBasket",
+    "department": "Fresh Groceries",
+    "base_price": 320.00,
+    "inventory_count": 60,
+    "attributes": {
+      "storage_temp_c": 4,
+      "shelf_life_days": 7,
+      "organic_certified": true
+    }
+  },
+  {
+    "sku": "GROC-3002",
+    "title": "Cold-Pressed Alphonso Mango Pulp 1L",
+    "brand": "FarmFresh",
+    "department": "Fresh Groceries",
+    "base_price": 450.00,
+    "inventory_count": 35,
+    "attributes": {
+      "storage_temp_c": 2,
+      "shelf_life_days": 14,
+      "preservatives": "None"
+    }
+  }
+]

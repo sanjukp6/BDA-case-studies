@@ -1,0 +1,78 @@
+=== 1. Bucket Pattern Ingestion ($push, $inc, $min, $max with upsert) ===
+[
+  {
+    device_id: 'DEV-101',
+    factory: 'Plant-A',
+    max_temp_c: 84.2,
+    max_vibration_mm_s: 5.8,
+    min_temp_c: 68.5,
+    reading_count: 3
+  },
+  {
+    device_id: 'DEV-102',
+    factory: 'Plant-A',
+    max_temp_c: 65.4,
+    max_vibration_mm_s: 2.2,
+    min_temp_c: 62,
+    reading_count: 2
+  },
+  {
+    device_id: 'DEV-201',
+    factory: 'Plant-B',
+    max_temp_c: 88.6,
+    max_vibration_mm_s: 6.4,
+    min_temp_c: 79,
+    reading_count: 2
+  }
+]
+
+=== 2. Deploying Compound Index { device_id: 1, start_time: 1 } ===
+[
+  {
+    name: '_id_',
+    key: {
+      _id: 1
+    }
+  },
+  {
+    name: 'idx_device_start_time',
+    key: {
+      device_id: 1,
+      start_time: 1
+    }
+  }
+]
+
+=== 3. Real-Time Telemetry Analytics & Threshold Alerts by Factory ===
+[
+  {
+    samples: 3,
+    factory: 'Plant-A',
+    device_id: 'DEV-101',
+    avg_temp_c: 75.27,
+    max_temp_spike_c: 84.2,
+    max_vibration_mm_s: 5.8,
+    min_voltage_v: 228.5,
+    alert_status: 'ALERT_HIGH_THERMAL_OR_VIBRATION'
+  },
+  {
+    samples: 2,
+    factory: 'Plant-A',
+    device_id: 'DEV-102',
+    avg_temp_c: 63.7,
+    max_temp_spike_c: 65.4,
+    max_vibration_mm_s: 2.2,
+    min_voltage_v: 231.8,
+    alert_status: 'NORMAL'
+  },
+  {
+    samples: 2,
+    factory: 'Plant-B',
+    device_id: 'DEV-201',
+    avg_temp_c: 83.8,
+    max_temp_spike_c: 88.6,
+    max_vibration_mm_s: 6.4,
+    min_voltage_v: 219.5,
+    alert_status: 'ALERT_HIGH_THERMAL_OR_VIBRATION'
+  }
+]

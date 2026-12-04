@@ -1,0 +1,53 @@
+=== 1. Inserting Book Records into Books Collection ===
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b12b0b47544f4be36cc8bb7'),
+    '1': ObjectId('6b12b0b47544f4be36cc8bb8'),
+    '2': ObjectId('6b12b0b47544f4be36cc8bb9'),
+    '3': ObjectId('6b12b0b47544f4be36cc8bba')
+  }
+}
+
+=== 2. Updating Author Name for BK102 ===
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+=== 3. Deleting Selected Book (BK104) ===
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+
+=== 4. Final Books Collection Records ===
+[
+  {
+    book_id: 'BK101',
+    title: 'Designing Data-Intensive Applications',
+    author: 'Martin Kleppmann',
+    category: 'Distributed Systems',
+    copies: 4,
+    available: true
+  },
+  {
+    book_id: 'BK102',
+    title: 'Clean Code',
+    author: 'Uncle Bob (Robert C. Martin)',
+    category: 'Software Engineering',
+    copies: 6,
+    available: true
+  },
+  {
+    book_id: 'BK103',
+    title: 'Database Internals',
+    author: 'Alex Petrov',
+    category: 'Databases',
+    copies: 3,
+    available: true
+  }
+]

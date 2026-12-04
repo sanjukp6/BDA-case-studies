@@ -1,0 +1,40 @@
+=== 1. Inserting Student Marks Data ===
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b12b0b6f39fdec2cb64daa7'),
+    '1': ObjectId('6b12b0b6f39fdec2cb64daa8'),
+    '2': ObjectId('6b12b0b6f39fdec2cb64daa9'),
+    '3': ObjectId('6b12b0b6f39fdec2cb64daaa'),
+    '4': ObjectId('6b12b0b6f39fdec2cb64daab'),
+    '5': ObjectId('6b12b0b6f39fdec2cb64daac')
+  }
+}
+
+=== 2. Students Scoring Above 80 Marks (Sorted Descending by Marks) ===
+[
+  {
+    student_id: 'S204',
+    name: 'Sneha Reddy',
+    department: 'CSE',
+    marks: 95
+  },
+  {
+    student_id: 'S201',
+    name: 'Aarav Sharma',
+    department: 'CSE',
+    marks: 92
+  },
+  {
+    student_id: 'S202',
+    name: 'Priya Nair',
+    department: 'ISE',
+    marks: 88
+  },
+  {
+    student_id: 'S205',
+    name: 'Vikram Kulkarni',
+    department: 'ISE',
+    marks: 81
+  }
+]

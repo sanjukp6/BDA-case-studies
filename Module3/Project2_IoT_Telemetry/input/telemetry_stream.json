@@ -1,0 +1,9 @@
+[
+  { "device_id": "DEV-101", "factory": "Plant-A", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:05:00Z", "temp_c": 68.5, "vibration_mm_s": 2.4, "voltage_v": 231.0 },
+  { "device_id": "DEV-101", "factory": "Plant-A", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:20:00Z", "temp_c": 84.2, "vibration_mm_s": 5.8, "voltage_v": 228.5 },
+  { "device_id": "DEV-101", "factory": "Plant-A", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:45:00Z", "temp_c": 73.1, "vibration_mm_s": 3.1, "voltage_v": 230.2 },
+  { "device_id": "DEV-102", "factory": "Plant-A", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:12:00Z", "temp_c": 62.0, "vibration_mm_s": 1.9, "voltage_v": 232.4 },
+  { "device_id": "DEV-102", "factory": "Plant-A", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:38:00Z", "temp_c": 65.4, "vibration_mm_s": 2.2, "voltage_v": 231.8 },
+  { "device_id": "DEV-201", "factory": "Plant-B", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:15:00Z", "temp_c": 79.0, "vibration_mm_s": 4.9, "voltage_v": 224.0 },
+  { "device_id": "DEV-201", "factory": "Plant-B", "bucket_start": "2026-12-04T10:00:00Z", "ts": "2026-12-04T10:40:00Z", "temp_c": 88.6, "vibration_mm_s": 6.4, "voltage_v": 219.5 }
+]
