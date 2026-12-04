@@ -1,0 +1,15 @@
+=== TOP 5 MOST VISITED WEB PAGES ===
+1. /home — 5 visits
+2. /movies — 4 visits
+3. /trending — 4 visits
+4. /watchlist — 2 visits
+5. /about — 1 visits
+
+=== ALL PAGE VISIT COUNTS ===
+/home | 5
+/movies | 4
+/trending | 4
+/watchlist | 2
+/about | 1
+/help | 1
+/pricing | 1

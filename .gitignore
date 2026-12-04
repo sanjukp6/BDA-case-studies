@@ -1,0 +1,4 @@
+**/checkpoint/
+derby.log
+pig_*.log
+__pycache__/

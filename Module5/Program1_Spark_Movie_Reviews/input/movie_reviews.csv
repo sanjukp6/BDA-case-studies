@@ -1,0 +1,9 @@
+review_id,movie_title,sentiment,review_text
+R001,Inception,positive,Mind-bending visuals and tight pacing from start to finish
+R002,Dune Part Two,positive,Epic cinematography and compelling performances
+R003,Generic Action Sequel,negative,Predictable plot and weak dialogue throughout
+R004,Midnight Library,positive,Thoughtful story with genuine emotional depth
+R005,Rush Hour Reboot,negative,Forced jokes and disjointed editing
+R006,Arrival,positive,Smart sci-fi mystery with a resonant payoff
+R007,Slow Burn Thriller,negative,Dragged out second act with no real tension
+R008,Neon Horizon,positive,Sharp direction and great score

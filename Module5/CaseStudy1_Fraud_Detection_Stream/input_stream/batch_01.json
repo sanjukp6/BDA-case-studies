@@ -1,0 +1,5 @@
+{"txn_id":"TXN-9001","card_id":"CARD-101","amount":120.50,"location_gps":"12.9716,77.5946","city":"Bengaluru","timestamp":"2026-12-04T10:00:10Z"}
+{"txn_id":"TXN-9002","card_id":"CARD-101","amount":2450.00,"location_gps":"19.0760,72.8777","city":"Mumbai","timestamp":"2026-12-04T10:02:20Z"}
+{"txn_id":"TXN-9003","card_id":"CARD-101","amount":4890.00,"location_gps":"28.6139,77.2090","city":"Delhi","timestamp":"2026-12-04T10:04:05Z"}
+{"txn_id":"TXN-9004","card_id":"CARD-102","amount":45.00,"location_gps":"14.4644,75.9218","city":"Davangere","timestamp":"2026-12-04T10:01:30Z"}
+{"txn_id":"TXN-9005","card_id":"CARD-103","amount":6200.00,"location_gps":"13.0827,80.2707","city":"Chennai","timestamp":"2026-12-04T10:03:45Z"}

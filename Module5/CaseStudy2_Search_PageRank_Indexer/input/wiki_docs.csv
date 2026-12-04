@@ -1,0 +1,7 @@
+doc_id,title,outlinks,body_text
+DOC-01,Master Compliance & Regulatory Policy,DOC-02 DOC-03 DOC-04,master compliance regulatory policy audit framework governance standard
+DOC-02,Financial Risk & Velocity Controls,DOC-03 DOC-04,financial risk velocity controls fraud anomaly detection limit policy
+DOC-03,Data Retention & Archival Standard,DOC-04,data retention archival standard compliance log storage policy
+DOC-04,Core Security Baseline Reference,,core security baseline reference encryption access control standard
+DOC-05,Duplicate Legacy Memo v1,DOC-03,duplicate legacy memo compliance policy draft outdated note
+DOC-06,Search Ranking & Graph Index Spec,DOC-01 DOC-02 DOC-04,search ranking graph index pagerank tfidf relevance authority

@@ -1,0 +1,7 @@
+=== PAGERANK (d=0.85, iters=15) + TF-IDF HYBRID SEARCH INDEX ===
+1. DOC-04 (Core Security Baseline Reference) | PageRank=0.3808 | TF-IDF=3.5114 | HybridScore=1.0000
+2. DOC-03 (Data Retention & Archival Standard) | PageRank=0.2300 | TF-IDF=2.9303 | HybridScore=0.6962
+3. DOC-02 (Financial Risk & Velocity Controls) | PageRank=0.1300 | TF-IDF=3.2497 | HybridScore=0.5751
+4. DOC-01 (Master Compliance & Regulatory Policy) | PageRank=0.1013 | TF-IDF=3.4242 | HybridScore=0.5497
+5. DOC-06 (Search Ranking & Graph Index Spec) | PageRank=0.0789 | TF-IDF=3.3614 | HybridScore=0.5073
+6. DOC-05 (Duplicate Legacy Memo v1) | PageRank=0.0789 | TF-IDF=3.1373 | HybridScore=0.4818

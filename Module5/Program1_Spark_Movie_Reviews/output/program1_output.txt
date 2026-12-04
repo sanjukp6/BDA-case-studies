@@ -1,0 +1,15 @@
+=== MOVIE REVIEW SENTIMENT SUMMARY ===
+Total Analyzed Reviews: 8
+
+Positive Reviews: 5
+Negative Reviews: 3
+
+=== BREAKDOWN BY MOVIE & SENTIMENT ===
+Arrival | positive | 1
+Dune Part Two | positive | 1
+Generic Action Sequel | negative | 1
+Inception | positive | 1
+Midnight Library | positive | 1
+Neon Horizon | positive | 1
+Rush Hour Reboot | negative | 1
+Slow Burn Thriller | negative | 1
